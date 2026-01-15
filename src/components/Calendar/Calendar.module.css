@@ -1,0 +1,61 @@
+.calendar {
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 380px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.header h2 {
+  text-transform: capitalize;
+}
+
+.header button {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+}
+
+.dayLabel {
+  text-align: center;
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.day {
+  aspect-ratio: 1;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #f3f4f6;
+}
+
+.day:hover {
+  background: #2563eb;
+  color: white;
+}
+
+.day:disabled {
+  background: #e5e7eb;
+  color: #9ca3af;
+  cursor: not-allowed;
+}
+
+.selected {
+  background: #2563eb;
+  color: white;
+}
